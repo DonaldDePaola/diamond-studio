@@ -20,3 +20,6 @@ Drums: fat woody tom-like snare, deep kick, rounded toms; precise MIDI, no human
 Audio and MIDI recording, piano roll, editing, looping, overdubbing, tempo, meter, metronome, volume automation, undo, saving and WAV export. No third-party hosting initially. Architecture not selected.
 
 See AGENDA.md, HISTORY.md and RESET.md as they are established. Public repository: never commit secrets, private recordings or unlicensed assets.
+
+## Clean clarification (2027-01-01)
+Do not target a particular amplifier model. Aim for full, alive, natural clean DI character, preserving pickup and picking response. Amp captures are optional tools, not the goal. Automatically detect and reduce electrical hum and harmonics (60 Hz locally, 50 Hz elsewhere), preserving tone and dynamics; no noise gate or controls required. Apply hum reduction principle to Drive as well. Microphone instrument track proposed, not yet approved.
