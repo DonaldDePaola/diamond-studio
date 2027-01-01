@@ -6,3 +6,5 @@ Personal studio mission, 16-track limit, nine engines and roadmap established. G
 Next: inventory target computer, OS, audio interface, microphones, instruments and MIDI equipment. Confirm reset protocol and versioning. Then begin technical research.
 
 2027-01-01: Initial equipment inventory sufficient for planning. Clean direction clarified: natural lively DI, not amp imitation; automatic single-coil hum reduction. Next: musical reference library, then reusable technology research. No audio tests yet.
+
+2027-01-01 | Diamond Lab 001: 26 CC0 acoustic snare candidates selected and lossless level-matched. Blind mobile-first audition UI, vote persistence and results exports built. Original source pack license files and per-hit provenance recorded. Audio decode/hash and mock UI logic tests pass. Live browser and iPhone test pending. No winner selected. Next: listen and return verdicts.
