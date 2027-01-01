@@ -18,3 +18,5 @@ Next: inventory target computer, OS, audio interface, microphones, instruments a
 2027-01-01: Lab 002B completed by owner: original Birch control preferred over all blends. See research/LAB_002B_RESULTS.md. Next: resonance experiment.
 
 2027-01-01: Lab 002C completed: three Yes resonance variants, original control rejected. See research/LAB_002C_RESULTS.md. Next: attack and decay.
+
+2027-01-01: Lab 002D completed. Two unchanged-envelope resonance profiles preferred. All enhanced-tail variants rejected. See research/LAB_002D_RESULTS.md. Next: source licensed acoustic kick for groove experiment.
