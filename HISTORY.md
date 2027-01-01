@@ -10,3 +10,5 @@ Next: inventory target computer, OS, audio interface, microphones, instruments a
 2027-01-01 | Diamond Lab 001: 26 CC0 acoustic snare candidates selected and lossless level-matched. Blind mobile-first audition UI, vote persistence and results exports built. Original source pack license files and per-hit provenance recorded. Audio decode/hash and mock UI logic tests pass. Live browser and iPhone test pending. No winner selected. Next: listen and return verdicts.
 
 2027-01-01: GitHub Pages enabled and deployment succeeded. Live Chrome smoke test confirmed sample 01 playback, Almost vote, advancement to sample 02, reload persistence and reset to zero. Temporary test vote cleared. iPhone listening remains to be tested by owner. Live round: https://donalddepaola.github.io/diamond-studio/lab/
+
+2027-01-01: Owner completed Lab 001: 2 Yes, 12 Almost, 12 No. Neither favorite meets target. Approved original signature sound creation using licensed acoustic recordings as ingredients, and evaluating kick/snare relationship. See research/LAB_001_RESULTS.md and MASTER.md. Next: Lab 002 custom sound experiments; not built yet.
