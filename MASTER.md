@@ -23,3 +23,6 @@ See AGENDA.md, HISTORY.md and RESET.md as they are established. Public repositor
 
 ## Clean clarification (2027-01-01)
 Do not target a particular amplifier model. Aim for full, alive, natural clean DI character, preserving pickup and picking response. Amp captures are optional tools, not the goal. Automatically detect and reduce electrical hum and harmonics (60 Hz locally, 50 Hz elsewhere), preserving tone and dynamics; no noise gate or controls required. Apply hum reduction principle to Drive as well. Microphone instrument track proposed, not yet approved.
+
+## Signature sound creation (2027-01-01)
+Licensed recordings are raw materials, not a menu of finished sounds. Develop an original Diamond signature through iterative acoustic layering, tuning, envelope shaping and processing, preserving coherent natural dynamics and velocity response. Blind auditions identify ingredients, not necessarily winners. The final drum kit still has one snare, one kick and one set of toms. Evaluate snare and kick together as well as separately. Owner's target: "Pierces you, but without sounding piercing." Deep, low, tom-like resonance, decisive nonabrasive attack, restrained wires, musical decay; kick and snare feel like the same breath. No sound approved yet.
