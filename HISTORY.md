@@ -16,3 +16,5 @@ Next: inventory target computer, OS, audio interface, microphones, instruments a
 2027-01-01: Lab 002A published and owner completed eight tuning variants. Two Yes, one Almost, five No. Owner reports getting closer. See research/LAB_002A_RESULTS.md. Next: 002B layering, Instant only in sections.
 
 2027-01-01: Lab 002B completed by owner: original Birch control preferred over all blends. See research/LAB_002B_RESULTS.md. Next: resonance experiment.
+
+2027-01-01: Lab 002C completed: three Yes resonance variants, original control rejected. See research/LAB_002C_RESULTS.md. Next: attack and decay.
