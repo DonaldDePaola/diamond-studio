@@ -14,3 +14,5 @@ Next: inventory target computer, OS, audio interface, microphones, instruments a
 2027-01-01: Owner completed Lab 001: 2 Yes, 12 Almost, 12 No. Neither favorite meets target. Approved original signature sound creation using licensed acoustic recordings as ingredients, and evaluating kick/snare relationship. See research/LAB_001_RESULTS.md and MASTER.md. Next: Lab 002 custom sound experiments; not built yet.
 
 2027-01-01: Lab 002A published and owner completed eight tuning variants. Two Yes, one Almost, five No. Owner reports getting closer. See research/LAB_002A_RESULTS.md. Next: 002B layering, Instant only in sections.
+
+2027-01-01: Lab 002B completed by owner: original Birch control preferred over all blends. See research/LAB_002B_RESULTS.md. Next: resonance experiment.
